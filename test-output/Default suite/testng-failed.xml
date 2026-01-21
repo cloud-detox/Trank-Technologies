@@ -3,12 +3,16 @@
 <suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
   <test thread-count="5" name="Default test(failed)">
     <classes>
-      <class name="tranktechnologies.tranktechnologies.Homepage">
+      <class name="tests.Trank_Technologies_Test">
         <methods>
-          <include name="Knowmore"/>
+          <include name="Test4_CFDTradingPage_Test"/>
+          <include name="launch"/>
+          <include name="Test1_GetFreeQuote_Test"/>
           <include name="close"/>
+          <include name="Test2_StockTrading_Test"/>
+          <include name="Test3_PaperTrading_Test"/>
         </methods>
-      </class> <!-- tranktechnologies.tranktechnologies.Homepage -->
+      </class> <!-- tests.Trank_Technologies_Test -->
     </classes>
   </test> <!-- Default test(failed) -->
 </suite> <!-- Failed suite [Default suite] -->
